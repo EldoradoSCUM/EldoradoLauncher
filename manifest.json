@@ -1,0 +1,12 @@
+
+{
+  "schemaVersion": 1,
+  "launcherVersion": "0.3.0",
+  "server": {
+    "name": "Eldorado",
+    "host": "208.115.206.27",
+    "port": 7022,
+    "portVerified": true
+  },
+  "mods": []
+}
