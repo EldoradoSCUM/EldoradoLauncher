@@ -1,12 +1,44 @@
 
 {
   "schemaVersion": 1,
-  "launcherVersion": "0.3.0",
+  "launcherVersion": "0.5.0",
   "server": {
     "name": "Eldorado",
     "host": "208.115.206.27",
     "port": 7022,
-    "portVerified": true
+    "portVerified": false
   },
-  "mods": []
+  "mods": [],
+  "externalMods": [
+    {
+      "name": "Fiat126p",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/441?tab=files",
+      "notes": "Pobierz z oryginalnej strony autora."
+    },
+    {
+      "name": "Improvised Screwdriver",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/393?tab=files",
+      "notes": "Pobierz z oryginalnej strony autora."
+    },
+    {
+      "name": "Mod SCUM #435",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/435?tab=files",
+      "notes": "Sprawdź nazwę i wymagania moda."
+    },
+    {
+      "name": "Larger Tool-Repair Kits",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/97?tab=files",
+      "notes": "Pobierz z oryginalnej strony autora."
+    },
+    {
+      "name": "Mod SCUM #110",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/110?tab=files",
+      "notes": "Sprawdź nazwę i wymagania moda."
+    },
+    {
+      "name": "Mod SCUM #436",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/436?tab=files",
+      "notes": "Sprawdź nazwę i wymagania moda."
+    }
+  ]
 }
