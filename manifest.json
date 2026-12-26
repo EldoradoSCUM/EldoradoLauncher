@@ -1,14 +1,23 @@
-
 {
   "schemaVersion": 1,
-  "launcherVersion": "0.5.0",
+  "launcherVersion": "1.1.0",
   "server": {
     "name": "Eldorado",
     "host": "208.115.206.27",
     "port": 7022,
     "portVerified": false
   },
-  "mods": [],
+  "mods": [
+    {
+      "name": "EldoradoMODS",
+      "version": "1.1.0",
+      "side": "ClientOnly",
+      "fileName": "EldoradoMODS.zip",
+      "downloadUrl": "https://github.com/pultrum473-design/EldoradoLauncher/releases/download/EldoradoMods/EldoradoMODS.zip",
+      "sha256": "c18ba07763d34a24ed0aaaebc96c5e7c24047c6c44a38a64ad3204115a96b2dc",
+      "notes": "Wymagane mody serwera Eldorado; zweryfikuj zgodność instalacji klienta i uprawnienia do redystrybucji."
+    }
+  ],
   "externalMods": [
     {
       "name": "Fiat126p",
