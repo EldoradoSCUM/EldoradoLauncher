@@ -18,13 +18,13 @@
       "notes": "Wymagane mody Eldorado; przetestuj zgodność instalacji klienta i upewnij się, że pliki mogą być redystrybuowane."
     },
     {
-      "name": "EldoradoWeaponHUD",
+      "name": "KruzAudi",
       "version": "1.0.0",
       "side": "ClientOnly",
-      "fileName": "EldoradoWeaponHUD.zip",
-      "downloadUrl": "https://github.com/EldoradoSCUM/EldoradoLauncher/releases/download/EldoradoMods/EldoradoWeaponHUD.zip",
-      "sha256": "176dcf956b846ea4fe415bb882e114aa7c98b6ed629d87c6f0c79988248a5c9c",
-      "notes": "WeaponHUD wymagany dla graczy Eldorado; instalowany osobno przez launcher."
+      "fileName": "KruzAudi.zip",
+      "downloadUrl": "https://github.com/EldoradoSCUM/EldoradoLauncher/releases/download/EldoradoMods/KruzAudi.zip",
+      "sha256": "1eadcfff4540a5369492817231ab5d3834ad0b8301b75e0d6eb1d62c131774e2",
+      "notes": "Pakiet moda KruzAudi dla graczy Eldorado."
     }
   ],
   "externalMods": [
@@ -45,6 +45,12 @@
       "author": "S1l3ntn1nja",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/97?tab=files",
       "notes": "Pobierz z oryginalnej strony autora."
+    },
+    {
+      "name": "SCUM Tactical Weapon HUD – Real Time Ammo, Jam Risk, Durability",
+      "author": "mircorvcn",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/436",
+      "notes": "Pobieraj wyłącznie z oryginalnej strony autora. Autor zabrania publikowania pliku na innych stronach. Wymaga opcji uruchamiania -nobattleye -fileopenlog; tylko single-player lub serwery prywatne bez BattlEye."
     }
   ]
 }
