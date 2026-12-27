@@ -19,12 +19,12 @@
     },
     {
       "name": "KruzAudi",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "side": "ClientOnly",
       "fileName": "KruzAudi.zip",
       "downloadUrl": "https://github.com/EldoradoSCUM/EldoradoLauncher/releases/download/EldoradoMods/KruzAudi.zip",
-      "sha256": "1eadcfff4540a5369492817231ab5d3834ad0b8301b75e0d6eb1d62c131774e2",
-      "notes": "Pakiet moda KruzAudi dla graczy Eldorado."
+      "sha256": "bdfc5e13ec685a1401578d43b466bef8dfeb42c7b3425ded71656a9c74ae7f31",
+      "notes": "Zaktualizowany pakiet moda KruzAudi dla graczy Eldorado."
     }
   ],
   "externalMods": [
