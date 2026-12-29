@@ -9,15 +9,6 @@
   },
   "mods": [
     {
-      "name": "EldoradoMODS",
-      "version": "1.1.0",
-      "side": "ClientOnly",
-      "fileName": "EldoradoMODs.zip",
-      "downloadUrl": "https://github.com/EldoradoSCUM/EldoradoLauncher/releases/download/EldoradoMods/EldoradoMODs.zip",
-      "sha256": "c18ba07763d34a24ed0aaaebc96c5e7c24047c6c44a38a64ad3204115a96b2dc",
-      "notes": "Wymagane mody Eldorado; przetestuj zgodność instalacji klienta i upewnij się, że pliki mogą być redystrybuowane."
-    },
-    {
       "name": "EldoradoWeaponHUD",
       "version": "1.0.0",
       "side": "ClientOnly",
