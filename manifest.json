@@ -5,7 +5,7 @@
     "name": "Eldorado",
     "host": "208.115.206.27",
     "port": 7022,
-    "queryPort": 7022,
+    "queryPort": 7030,
     "portVerified": true
   },
   "mods": [
