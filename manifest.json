@@ -22,10 +22,34 @@
     }
   ],
   "serverMods": [
-    "Kruz 100 + Audi A6",
-    "Bell 47"
+    {
+      "name": "Bell 47",
+      "version": "1.0",
+      "installPath": "Mods/Bell47",
+      "status": "Mod folderowy — zachowaj pełny folder Bell47; pobieraj z oryginalnego źródła.",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/449"
+    },
+    {
+      "name": "HomyPack Auto — Kruz 100 + Audi A6",
+      "version": "1.1",
+      "installPath": "Content/Paks/~mods",
+      "status": "Paczka .pak — instalacja do ~mods; używaj tylko wersji zgodnej z serwerem i grą.",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/448"
+    }
   ],
   "externalMods": [
+    {
+      "name": "Bell 47",
+      "author": "Troopermanaic",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/449?tab=files",
+      "notes": "Pobieraj z oryginalnej strony autora. Autor zabrania ponownego hostowania pliku bez zgody. Mod wymaga zachowania folderu Bell47 wewnątrz SCUM\\SCUM\\Mods."
+    },
+    {
+      "name": "HomyPack Auto — Kruz 100 + Audi A6",
+      "author": "Khomych / XOM9IKKZ",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/448?tab=files",
+      "notes": "Pobieraj z oryginalnej strony autora. Autor ogranicza redystrybucję; instaluj pliki .pak do SCUM\\SCUM\\Content\\Paks\\~mods. Zweryfikuj zgodność wersji i testy serwerowe przed użyciem."
+    },
     {
       "name": "Fiat126p",
       "author": "",
@@ -49,12 +73,6 @@
       "author": "mircorvcn",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/436",
       "notes": "Pobieraj wyłącznie z oryginalnej strony autora. Autor zabrania publikowania pliku na innych stronach. Wymaga opcji uruchamiania -nobattleye -fileopenlog; tylko single-player lub serwery prywatne bez BattlEye."
-    },
-    {
-      "name": "Bell 47",
-      "author": "Troopermanaic",
-      "sourceUrl": "https://www.nexusmods.com/scum/mods/449?tab=files",
-      "notes": "Pobieraj z oryginalnej strony autora. Autor zabrania ponownego hostowania pliku bez zgody; instalacja klienta wymaga folderu SCUM\\SCUM\\Mods\\Bell47."
     }
   ]
 }
