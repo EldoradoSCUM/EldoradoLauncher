@@ -30,6 +30,17 @@
       "installPath": "Content/Paks/~mods",
       "preserveArchivePaths": false,
       "notes": "Paczka z wydania EldoradoMods. Instalowana do SCUM\\SCUM\\Content\\Paks\\~mods. Suma SHA-256 pochodzi z metadanych GitHub Release."
+    },
+    {
+      "name": "Bell 47",
+      "version": "Wydanie EldoradoMods 2026-12-30",
+      "side": "ClientOnly",
+      "fileName": "Bell47.zip",
+      "downloadUrl": "https://github.com/EldoradoSCUM/EldoradoLauncher/releases/download/EldoradoMods/Bell47.zip",
+      "sha256": "863b5b506f5394d7aaf7e70361db29618b79bc1629a428a486c500a7c6b95858",
+      "installPath": "Mods",
+      "preserveArchivePaths": true,
+      "notes": "Autor udzielił zgody na dystrybucję przez Eldorado Launcher. Archiwum zawiera katalog Bell47/; instalator zachowuje strukturę ZIP i rozpakowuje zawartość do SCUM\\SCUM\\Mods, tworząc SCUM\\SCUM\\Mods\\Bell47. Zainstalowana ścieżka powinna zawierać Bell47.uplugin oraz foldery Config i Content."
     }
   ],
   "serverMods": [
@@ -70,12 +81,6 @@
     }
   ],
   "externalMods": [
-    {
-      "name": "Bell 47",
-      "author": "Troopermanaic",
-      "sourceUrl": "https://www.nexusmods.com/scum/mods/449?tab=files",
-      "notes": "Nie dodano do automatycznej dystrybucji launchera: autor na Nexus Mods wyraźnie zabrania przesyłania pliku na inne strony. Pobierz wersję klienta z oryginalnego źródła i skopiuj folder Bell47 do SCUM\\SCUM\\Mods\\Bell47. Włączenie automatycznej instalacji z naszego hostingu wymaga uprzedniej zgody autora."
-    },
     {
       "name": "HomyPack Auto — Kruz 100 + Audi A6",
       "author": "Khomych / XOM9IKKZ",
