@@ -5,7 +5,7 @@
     "name": "Eldorado",
     "host": "208.115.206.27",
     "port": 7022,
-    "queryPort": 7022,
+    "queryPort": 0,
     "portVerified": false
   },
   "mods": [
@@ -24,16 +24,16 @@
   "serverMods": [
     {
       "name": "Bell 47",
-      "version": "1.0",
+      "version": "1",
       "installPath": "Mods/Bell47",
       "status": "Mod folderowy. Pełny folder Bell47 trafia do SCUM\\SCUM\\Mods. Wersja klienta i serwera musi być zgodna.",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/449?tab=files"
     },
     {
       "name": "HomyPack Auto — Kruz 100 + Audi A6",
-      "version": "1.1",
+      "version": "1.0 (według przesłanej dokumentacji)",
       "installPath": "Content/Paks/~mods",
-      "status": "Paczka .pak instalowana do Content\\Paks\\~mods. Strona autora opisuje wersję 1.1 jako działającą na dedykowanych serwerach.",
+      "status": "Paczka .pak do ~mods. Według przesłanej dokumentacji v1.0 była testowana tylko w single-player; Nexus ma nowszą aktualizację 1.1 opisywaną jako działająca na serwerach dedykowanych. Potwierdź wersję faktycznie zainstalowaną.",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/448?tab=files"
     }
   ],
@@ -48,7 +48,7 @@
       "name": "HomyPack Auto — Kruz 100 + Audi A6",
       "author": "Khomych / XOM9IKKZ",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/448?tab=files",
-      "notes": "Pobieraj z oryginalnej strony autora. Pliki .pak trafiają do SCUM\\SCUM\\Content\\Paks\\~mods. Wersja 1.0 była testowana tylko w single-player; strona opisuje wersję 1.1 jako działającą na dedykowanych serwerach."
+      "notes": "Pobieraj z oryginalnej strony autora. Aktualizacja 1.1 jest opisywana jako działająca na serwerach dedykowanych; synchronizuj wersję serwera i klienta."
     },
     {
       "name": "Fiat126p",
