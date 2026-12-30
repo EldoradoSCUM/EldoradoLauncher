@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "launcherVersion": "1.1.3",
+  "launcherVersion": "1.2.0",
   "server": {
     "name": "Eldorado",
     "host": "208.115.206.27",
     "port": 7022,
+    "queryPort": 0,
     "portVerified": false
   },
   "mods": [
@@ -15,8 +16,14 @@
       "fileName": "EldoradoWeaponHUD.zip",
       "downloadUrl": "https://github.com/EldoradoSCUM/EldoradoLauncher/releases/download/EldoradoMods/EldoradoWeaponHUD.zip",
       "sha256": "176dcf956b846ea4fe415bb882e114aa7c98b6ed629d87c6f0c79988248a5c9c",
-      "notes": "WeaponHUD dla graczy Eldorado; osobna paczka instalowana automatycznie przez launcher."
+      "installPath": "Content/Paks/~mods",
+      "preserveArchivePaths": false,
+      "notes": "WeaponHUD dla graczy Eldorado; instalowany do Content/Paks/~mods."
     }
+  ],
+  "serverMods": [
+    "Kruz 100 + Audi A6",
+    "Bell 47"
   ],
   "externalMods": [
     {
@@ -42,6 +49,12 @@
       "author": "mircorvcn",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/436",
       "notes": "Pobieraj wyłącznie z oryginalnej strony autora. Autor zabrania publikowania pliku na innych stronach. Wymaga opcji uruchamiania -nobattleye -fileopenlog; tylko single-player lub serwery prywatne bez BattlEye."
+    },
+    {
+      "name": "Bell 47",
+      "author": "Troopermanaic",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/449?tab=files",
+      "notes": "Pobieraj z oryginalnej strony autora. Autor zabrania ponownego hostowania pliku bez zgody; instalacja klienta wymaga folderu SCUM\\SCUM\\Mods\\Bell47."
     }
   ]
 }
