@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "serverId": "42426506",
+  "name": "Eldorado",
+  "host": "208.115.206.27",
+  "gamePort": 7022,
+  "queryPort": null,
+  "status": "unknown",
+  "players": null,
+  "maxPlayers": null,
+  "source": "Waiting for GitHub Actions status check",
+  "checkedAtUtc": "2026-12-30T18:05:09Z",
+  "error": "This is an initial placeholder. It is not a live server status."
+}
