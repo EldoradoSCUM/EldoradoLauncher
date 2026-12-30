@@ -23,18 +23,53 @@
   ],
   "serverMods": [
     {
-      "name": "Bell 47",
-      "version": "1",
-      "installPath": "Mods/Bell47",
-      "status": "Mod folderowy. Pełny folder Bell47 trafia do SCUM\\SCUM\\Mods. Wersja klienta i serwera musi być zgodna.",
-      "sourceUrl": "https://www.nexusmods.com/scum/mods/449?tab=files"
+      "name": "EldoradoWeaponHUD",
+      "version": "1.0.0",
+      "installPath": "Content/Paks/~mods",
+      "status": "Paczka klienta zarządzana przez launcher.",
+      "sourceUrl": "https://github.com/EldoradoSCUM/EldoradoLauncher/releases/tag/EldoradoMods"
     },
     {
       "name": "HomyPack Auto — Kruz 100 + Audi A6",
-      "version": "1.0 (według przesłanej dokumentacji)",
+      "version": "1.0 (przesłana dokumentacja)",
       "installPath": "Content/Paks/~mods",
-      "status": "Paczka .pak do ~mods. Według przesłanej dokumentacji v1.0 była testowana tylko w single-player; Nexus ma nowszą aktualizację 1.1 opisywaną jako działająca na serwerach dedykowanych. Potwierdź wersję faktycznie zainstalowaną.",
+      "status": "Paczka pojazdów .pak. Przesłana dokumentacja v1.0 opisuje testy single-player; potwierdź wersję serwerową.",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/448?tab=files"
+    },
+    {
+      "name": "Bell 47",
+      "version": "Do potwierdzenia",
+      "installPath": "Mods/Bell47",
+      "status": "Mod folderowy — zachowaj pełny folder Bell47 wewnątrz SCUM\\SCUM\\Mods.",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/449?tab=files"
+    },
+    {
+      "name": "Fiat126p",
+      "version": "Do potwierdzenia",
+      "installPath": "Content/Paks/~mods",
+      "status": "Źródło zewnętrzne; sprawdź wersję zainstalowaną na serwerze i kliencie.",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/441?tab=files"
+    },
+    {
+      "name": "Improvised Screwdriver",
+      "version": "Do potwierdzenia",
+      "installPath": "Content/Paks/~mods",
+      "status": "Źródło zewnętrzne; sprawdź wersję zainstalowaną na serwerze i kliencie.",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/393?tab=files"
+    },
+    {
+      "name": "Larger Tool-Repair Kits",
+      "version": "Do potwierdzenia",
+      "installPath": "Content/Paks/~mods",
+      "status": "Źródło zewnętrzne; sprawdź wersję zainstalowaną na serwerze i kliencie.",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/97?tab=files"
+    },
+    {
+      "name": "SCUM Tactical Weapon HUD",
+      "version": "Do potwierdzenia",
+      "installPath": "Content/Paks/~mods",
+      "status": "Pobieraj z oryginalnego źródła autora; nie hostuj kopii bez zgody.",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/436"
     }
   ],
   "externalMods": [
@@ -48,7 +83,7 @@
       "name": "HomyPack Auto — Kruz 100 + Audi A6",
       "author": "Khomych / XOM9IKKZ",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/448?tab=files",
-      "notes": "Pobieraj z oryginalnej strony autora. Aktualizacja 1.1 jest opisywana jako działająca na serwerach dedykowanych; synchronizuj wersję serwera i klienta."
+      "notes": "Pobieraj z oryginalnej strony autora. Przesłana dokumentacja v1.0 wskazuje testy single-player; sprawdź nowszą wersję i wsparcie dedykowanego serwera."
     },
     {
       "name": "Fiat126p",
@@ -72,7 +107,7 @@
       "name": "SCUM Tactical Weapon HUD – Real Time Ammo, Jam Risk, Durability",
       "author": "mircorvcn",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/436",
-      "notes": "Pobieraj wyłącznie z oryginalnej strony autora. Wymaga opcji uruchamiania -nobattleye -fileopenlog; tylko single-player lub serwery prywatne bez BattlEye."
+      "notes": "Pobieraj wyłącznie z oryginalnej strony autora. Nie publikuj kopii na innym hostingu bez zgody."
     }
   ]
 }
