@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "launcherVersion": "1.2.4",
+  "launcherVersion": "1.2.8",
   "server": {
     "name": "Eldorado",
     "host": "208.115.206.27",
@@ -95,5 +95,253 @@
       "sourceUrl": "https://www.nexusmods.com/scum/mods/436",
       "notes": "Pobieraj wyłącznie z oryginalnej strony autora. Nie publikuj kopii na innym hostingu bez zgody."
     }
-  ]
+  ],
+  "serverSettings": {
+    "lastUpdated": "2026-12-28",
+    "source": "Log uruchomienia SCUM • SCUM (6).log",
+    "note": "To ostatni potwierdzony zrzut konfiguracji z logu serwera z 28.12.2026 — nie jest to podgląd na żywo z PingPerfect. Po zmianie ServerSettings.ini trzeba zaktualizować ustawienia w manifeście. Osobny parametr LootRarity nie wystąpił w tym logu; pokazujemy rzeczywiste mnożniki spawnerów przedmiotów.",
+    "categories": [
+      {
+        "title": "ZOMBIE / PUPPETY",
+        "description": "Liczebność, zachowanie i siła przeciwników PvE.",
+        "items": [
+          {
+            "label": "Maksymalna liczba puppetów",
+            "value": "900",
+            "detail": "MaxAllowedPuppets"
+          },
+          {
+            "label": "Bazowa liczba przeciwników w encounterze",
+            "value": "2,00×",
+            "detail": "EncounterBaseCharacterAmountMultiplier"
+          },
+          {
+            "label": "Dodatkowi przeciwnicy na gracza",
+            "value": "2,00×",
+            "detail": "EncounterExtraCharacterPerPlayerMultiplier"
+          },
+          {
+            "label": "Czas odradzania encounterów",
+            "value": "0,30×",
+            "detail": "EncounterCharacterRespawnTimeMultiplier"
+          },
+          {
+            "label": "Waga spawnów puppetów w świecie",
+            "value": "2,10×",
+            "detail": "PuppetWorldEncounterSpawnWeightMultiplier"
+          },
+          {
+            "label": "Zdrowie puppetów",
+            "value": "1,20×",
+            "detail": "PuppetHealthMultiplier"
+          },
+          {
+            "label": "Obrażenia zombie",
+            "value": "1,30×",
+            "detail": "ZombieDamageMultiplier"
+          },
+          {
+            "label": "Prędkość biegu puppetów",
+            "value": "0,70×",
+            "detail": "PuppetRunningSpeedMultiplier"
+          },
+          {
+            "label": "Puppety otwierają drzwi",
+            "value": "Nie",
+            "detail": "PuppetsCanOpenDoors = 0"
+          },
+          {
+            "label": "Puppety przeskakują okna",
+            "value": "Tak",
+            "detail": "PuppetsCanVaultWindows = 1"
+          },
+          {
+            "label": "Horda puppetów z lootem",
+            "value": "Włączona",
+            "detail": "EnableLootPuppetHorde = 1"
+          },
+          {
+            "label": "Spawn loot puppetów wyłączony",
+            "value": "Nie",
+            "detail": "DisableLootPuppetSpawning = 0"
+          }
+        ]
+      },
+      {
+        "title": "LOOT / PRZEDMIOTY",
+        "description": "Wartości mnożników odczytane z ustawień serwera.",
+        "items": [
+          {
+            "label": "Prawdopodobieństwo spawnerów przedmiotów",
+            "value": "0,60×",
+            "detail": "SpawnerProbabilityMultiplier"
+          },
+          {
+            "label": "Prawdopodobieństwo przy przeszukiwaniu",
+            "value": "0,60×",
+            "detail": "ExamineSpawnerProbabilityMultiplier"
+          },
+          {
+            "label": "Czas wygaśnięcia spawnerów",
+            "value": "0,50×",
+            "detail": "SpawnerExpirationTimeMultiplier"
+          },
+          {
+            "label": "Czas wygaśnięcia przy przeszukiwaniu",
+            "value": "1,00×",
+            "detail": "ExamineSpawnerExpirationTimeMultiplier"
+          },
+          {
+            "label": "Zamknięte pojemniki z lootem",
+            "value": "Włączone",
+            "detail": "EnableLockedLootContainers = 1"
+          },
+          {
+            "label": "Czas grupowego cooldownu przedmiotów",
+            "value": "0,70×",
+            "detail": "ItemCooldownGroupsDurationMultiplier"
+          },
+          {
+            "label": "Czas utrzymywania przedmiotów",
+            "value": "360 godzin",
+            "detail": "MaintainItemsExpirationTime = 360:00:00"
+          }
+        ]
+      },
+      {
+        "title": "MECHY / NPC / ZWIERZĘTA",
+        "description": "Sentry są wyłączone; dodatkowe limity przeciwników i zwierząt.",
+        "items": [
+          {
+            "label": "Mechy / sentry",
+            "value": "Wyłączone",
+            "detail": "DisableSentrySpawning = 1"
+          },
+          {
+            "label": "Ponowne pojawianie się mechów",
+            "value": "Wyłączone",
+            "detail": "EnableSentryRespawning = 0"
+          },
+          {
+            "label": "Maksymalna liczba uzbrojonych NPC",
+            "value": "3",
+            "detail": "MaxAllowedNPCs"
+          },
+          {
+            "label": "Poziom trudności uzbrojonych NPC",
+            "value": "3",
+            "detail": "ArmedNPCDifficultyLevel"
+          },
+          {
+            "label": "Zdrowie uzbrojonych NPC",
+            "value": "1,00×",
+            "detail": "ArmedNPCHealthMultiplier"
+          },
+          {
+            "label": "Obrażenia uzbrojonych NPC",
+            "value": "0,70×",
+            "detail": "ArmedNPCDamageMultiplier"
+          },
+          {
+            "label": "Gęstość zwierząt",
+            "value": "2,00×",
+            "detail": "AnimalGlobalDensityMultiplier"
+          },
+          {
+            "label": "Maksymalna liczba zwierząt",
+            "value": "100",
+            "detail": "MaxNonVirtualAnimalsInWorld"
+          }
+        ]
+      },
+      {
+        "title": "ŚWIAT / CZAS",
+        "description": "Limit slotów i cykl dnia na serwerze.",
+        "items": [
+          {
+            "label": "Maksymalna liczba graczy",
+            "value": "10",
+            "detail": "MaxPlayers"
+          },
+          {
+            "label": "Początek czasu w grze",
+            "value": "04:00",
+            "detail": "StartTimeOfDay"
+          },
+          {
+            "label": "Prędkość upływu czasu",
+            "value": "4,66×",
+            "detail": "TimeOfDaySpeed"
+          },
+          {
+            "label": "Wschód słońca",
+            "value": "04:30",
+            "detail": "SunriseTime"
+          },
+          {
+            "label": "Zachód słońca",
+            "value": "23:00",
+            "detail": "SunsetTime"
+          },
+          {
+            "label": "Ciemność nocy",
+            "value": "0,20",
+            "detail": "NighttimeDarkness"
+          },
+          {
+            "label": "Gain punktów sławy",
+            "value": "0,50×",
+            "detail": "FameGainMultiplier"
+          }
+        ]
+      },
+      {
+        "title": "POJAZDY / PALIWO",
+        "description": "Zużycie paliwa i czas utrzymania pojazdów.",
+        "items": [
+          {
+            "label": "Zużycie paliwa przez silnik",
+            "value": "1,10×",
+            "detail": "FuelDrainFromEngineMultiplier"
+          },
+          {
+            "label": "Mnożnik ceny benzyny",
+            "value": "3,20×",
+            "detail": "GasolinePricePerUnitMultiplier"
+          },
+          {
+            "label": "Maksymalny czas bezczynności pojazdu",
+            "value": "480 godzin (20 dni)",
+            "detail": "MaximumTimeOfVehicleInactivity"
+          },
+          {
+            "label": "Czas pojazdu w strefie zakazanej",
+            "value": "48 godzin",
+            "detail": "MaximumTimeForVehiclesInForbiddenZones"
+          }
+        ]
+      },
+      {
+        "title": "TRADER / ZADANIA",
+        "description": "Limity zadań u handlarzy odczytane z logu.",
+        "items": [
+          {
+            "label": "Zadania na cykl u jednego tradera",
+            "value": "3",
+            "detail": "MaxQuestsPerCyclePerTrader"
+          },
+          {
+            "label": "Aktywne zadania na tradera",
+            "value": "1",
+            "detail": "MaxSimultaneousQuestsPerTrader"
+          },
+          {
+            "label": "Odświeżenie puli zadań",
+            "value": "12 godzin",
+            "detail": "QuestsTraderRefillCooldown"
+          }
+        ]
+      }
+    ]
+  }
 }
