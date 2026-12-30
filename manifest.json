@@ -5,7 +5,7 @@
     "name": "Eldorado",
     "host": "208.115.206.27",
     "port": 7022,
-    "queryPort": 0,
+    "queryPort": 7022,
     "portVerified": false
   },
   "mods": [
@@ -26,15 +26,15 @@
       "name": "Bell 47",
       "version": "1.0",
       "installPath": "Mods/Bell47",
-      "status": "Mod folderowy — zachowaj pełny folder Bell47; pobieraj z oryginalnego źródła.",
-      "sourceUrl": "https://www.nexusmods.com/scum/mods/449"
+      "status": "Mod folderowy. Pełny folder Bell47 trafia do SCUM\\SCUM\\Mods. Wersja klienta i serwera musi być zgodna.",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/449?tab=files"
     },
     {
       "name": "HomyPack Auto — Kruz 100 + Audi A6",
       "version": "1.1",
       "installPath": "Content/Paks/~mods",
-      "status": "Paczka .pak — instalacja do ~mods; używaj tylko wersji zgodnej z serwerem i grą.",
-      "sourceUrl": "https://www.nexusmods.com/scum/mods/448"
+      "status": "Paczka .pak instalowana do Content\\Paks\\~mods. Strona autora opisuje wersję 1.1 jako działającą na dedykowanych serwerach.",
+      "sourceUrl": "https://www.nexusmods.com/scum/mods/448?tab=files"
     }
   ],
   "externalMods": [
@@ -42,13 +42,13 @@
       "name": "Bell 47",
       "author": "Troopermanaic",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/449?tab=files",
-      "notes": "Pobieraj z oryginalnej strony autora. Autor zabrania ponownego hostowania pliku bez zgody. Mod wymaga zachowania folderu Bell47 wewnątrz SCUM\\SCUM\\Mods."
+      "notes": "Pobieraj wyłącznie z oryginalnej strony autora. Autor zabrania ponownego hostowania pliku na innych stronach. Wymaga folderu SCUM\\SCUM\\Mods\\Bell47."
     },
     {
       "name": "HomyPack Auto — Kruz 100 + Audi A6",
       "author": "Khomych / XOM9IKKZ",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/448?tab=files",
-      "notes": "Pobieraj z oryginalnej strony autora. Autor ogranicza redystrybucję; instaluj pliki .pak do SCUM\\SCUM\\Content\\Paks\\~mods. Zweryfikuj zgodność wersji i testy serwerowe przed użyciem."
+      "notes": "Pobieraj z oryginalnej strony autora. Pliki .pak trafiają do SCUM\\SCUM\\Content\\Paks\\~mods. Wersja 1.0 była testowana tylko w single-player; strona opisuje wersję 1.1 jako działającą na dedykowanych serwerach."
     },
     {
       "name": "Fiat126p",
@@ -72,7 +72,7 @@
       "name": "SCUM Tactical Weapon HUD – Real Time Ammo, Jam Risk, Durability",
       "author": "mircorvcn",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/436",
-      "notes": "Pobieraj wyłącznie z oryginalnej strony autora. Autor zabrania publikowania pliku na innych stronach. Wymaga opcji uruchamiania -nobattleye -fileopenlog; tylko single-player lub serwery prywatne bez BattlEye."
+      "notes": "Pobieraj wyłącznie z oryginalnej strony autora. Wymaga opcji uruchamiania -nobattleye -fileopenlog; tylko single-player lub serwery prywatne bez BattlEye."
     }
   ]
 }
