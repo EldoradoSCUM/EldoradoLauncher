@@ -1,0 +1,48 @@
+name: Update Eldorado server status
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/update_server_status.py"
+      - ".github/workflows/update-server-status.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eldorado-server-status
+  cancel-in-progress: true
+
+jobs:
+  publish-status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Query BattleMetrics or Steam A2S
+        env:
+          BATTLEMETRICS_API_TOKEN: ${{ secrets.BATTLEMETRICS_API_TOKEN }}
+        run: python .github/scripts/update_server_status.py
+
+      - name: Commit public status snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/server-status.json public/index.html
+          if git diff --cached --quiet; then
+            echo "Status snapshot unchanged."
+          else
+            git commit -m "Update Eldorado server status"
+            git push
+          fi
