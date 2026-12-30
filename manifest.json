@@ -10,15 +10,26 @@
   },
   "mods": [
     {
-      "name": "EldoradoWeaponHUD",
-      "version": "1.0.0",
+      "name": "Drobne mody Eldorado",
+      "version": "2026-12-30",
       "side": "ClientOnly",
-      "fileName": "EldoradoWeaponHUD.zip",
-      "downloadUrl": "https://github.com/EldoradoSCUM/EldoradoLauncher/releases/download/EldoradoMods/EldoradoWeaponHUD.zip",
-      "sha256": "176dcf956b846ea4fe415bb882e114aa7c98b6ed629d87c6f0c79988248a5c9c",
+      "fileName": "Drobne.mody.zip",
+      "downloadUrl": "https://github.com/EldoradoSCUM/EldoradoLauncher/releases/download/EldoradoMods/Drobne.mody.zip",
+      "sha256": "3ba3abd66fd2874955d6ab707bd4e8dd0746bcc33c78edea346d4d8d09be66a1",
       "installPath": "Content/Paks/~mods",
       "preserveArchivePaths": false,
-      "notes": "WeaponHUD dla graczy Eldorado; instalowany do Content/Paks/~mods."
+      "notes": "Paczka z wydania EldoradoMods. Instalowana do SCUM\\SCUM\\Content\\Paks\\~mods. Pliki w ZIP muszą być na najwyższym poziomie albo w jednym wspólnym katalogu zawierającym same pliki."
+    },
+    {
+      "name": "HomyPack Auto — Kruz 100",
+      "version": "2026-12-30",
+      "side": "ClientOnly",
+      "fileName": "pakchunk900-Kruz100_P.zip",
+      "downloadUrl": "https://github.com/EldoradoSCUM/EldoradoLauncher/releases/download/EldoradoMods/pakchunk900-Kruz100_P.zip",
+      "sha256": "f14e57ed7088e33a54c5bcc235f85631e4d3779d295968c3ccfc3a45d88bc677",
+      "installPath": "Content/Paks/~mods",
+      "preserveArchivePaths": false,
+      "notes": "Paczka z wydania EldoradoMods. Instalowana do SCUM\\SCUM\\Content\\Paks\\~mods. Suma SHA-256 pochodzi z metadanych GitHub Release."
     }
   ],
   "serverMods": [
@@ -63,7 +74,7 @@
       "name": "Bell 47",
       "author": "Troopermanaic",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/449?tab=files",
-      "notes": "Pobieraj wyłącznie z oryginalnej strony autora. Autor zabrania ponownego hostowania pliku na innych stronach. Wymaga folderu SCUM\\SCUM\\Mods\\Bell47."
+      "notes": "Nie dodano do automatycznej dystrybucji launchera: autor na Nexus Mods wyraźnie zabrania przesyłania pliku na inne strony. Pobierz wersję klienta z oryginalnego źródła i skopiuj folder Bell47 do SCUM\\SCUM\\Mods\\Bell47. Włączenie automatycznej instalacji z naszego hostingu wymaga uprzedniej zgody autora."
     },
     {
       "name": "HomyPack Auto — Kruz 100 + Audi A6",
