@@ -23,14 +23,14 @@
     },
     {
       "name": "HomyPack Auto — Kruz 100",
-      "version": "2026-12-30",
+      "version": "2027-01-01",
       "side": "ClientOnly",
       "fileName": "pakchunk900-Kruz100_P.zip",
       "downloadUrl": "https://github.com/EldoradoSCUM/EldoradoLauncher/releases/download/EldoradoMods/pakchunk900-Kruz100_P.zip",
-      "sha256": "f14e57ed7088e33a54c5bcc235f85631e4d3779d295968c3ccfc3a45d88bc677",
+      "sha256": "1d8bce18ea710f7225e643942e95f650cc39d962155785a30a186438f4842339",
       "installPath": "Content/Paks/~mods",
       "preserveArchivePaths": false,
-      "notes": "Paczka z wydania EldoradoMods. Instalowana do SCUM\\SCUM\\Content\\Paks\\~mods. Suma SHA-256 pochodzi z metadanych GitHub Release."
+      "notes": "Zaktualizowana paczka HomyPack Auto. Instalowana do SCUM\\SCUM\\Content\\Paks\\~mods. Nazwa pliku i adres pobierania zachowane; SHA-256 odpowiada paczce opublikowanej 2027-01-01."
     },
     {
       "name": "Bell 47",
@@ -47,9 +47,9 @@
   "serverMods": [
     {
       "name": "HomyPack Auto — Kruz 100 + Audi A6",
-      "version": "Niepotwierdzona",
+      "version": "Paczka zaktualizowana 2027-01-01",
       "installPath": "Content/Paks/~mods",
-      "status": "Mod pojazdów w trakcie diagnostyki: wcześniejszy log zawierał błędy AkAudioEvent/Wwise. Potwierdź wersję na serwerze przed uznaniem za działającą.",
+      "status": "HomyPack Auto — Kruz 100 + Audi A6. Paczka klienta zarządzana przez Eldorado Launcher; ścieżka instalacji Content/Paks/~mods.",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/448?tab=files"
     },
     {
@@ -86,7 +86,7 @@
       "name": "HomyPack Auto — Kruz 100 + Audi A6",
       "author": "Khomych / XOM9IKKZ",
       "sourceUrl": "https://www.nexusmods.com/scum/mods/448?tab=files",
-      "notes": "Pobieraj z oryginalnej strony autora. Trwa diagnostyka zdarzeń AkAudioEvent/Wwise w zainstalowanej wersji."
+      "notes": "Źródło autora HomyPack Auto. Aktualna paczka klienta jest dostępna przez Eldorado Launcher."
     },
     {
       "name": "Fiat126p",
